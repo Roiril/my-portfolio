@@ -7,7 +7,7 @@ export const SITE_EMAIL = 'rinkyouaoi@gmail.com';
 
 export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@roilabo';
 export const NOTE_URL = 'https://note.com/roils';
-export const X_URL = 'https://x.com/Roil_HCI';
+export const X_URL = 'https://x.com/roilabo_jp';
 export const GITHUB_URL = 'https://github.com/Roiril';
 
 export const SOCIAL_LINKS: SocialLink[] = [

@@ -6,7 +6,7 @@ import Sukashi from './Sukashi';
 import { ZoomPage, ZoomProvider } from './Zoom';
 import './katakage.css';
 
-const X_POST = 'https://x.com/Roil_HCI/status/2125212536199139411';
+const X_POST = 'https://x.com/roilabo_jp/status/2125212536199139411';
 const srcOf = (n: number) => `/images/books/katakage/p${String(n).padStart(2, '0')}.webp`;
 const SPREADS = [[2, 3], [4, 5], [6, 7], [8, 9], [10, 11]];
 

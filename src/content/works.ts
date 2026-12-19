@@ -108,11 +108,11 @@ const baseWorks: Work[] = [
     ],
     media: [
       {
-        type: 'x', src: 'https://x.com/Roil_HCI/status/2084600134781096411', title: '公開時の PV', caption: '2026 年 8 月 4 日　unityroom での公開に合わせた PV',
+        type: 'x', src: 'https://x.com/roilabo_jp/status/2084600134781096411', title: '公開時の PV', caption: '2026 年 8 月 4 日　unityroom での公開に合わせた PV',
         stats: [{ label: '表示', value: '61,774' }, { label: 'いいね', value: '868' }, { label: 'リポスト', value: '108' }, { label: 'ブックマーク', value: '341' }],
       },
       {
-        type: 'x', src: 'https://x.com/Roil_HCI/status/2086271168156467599', title: 'アップデートの紹介', caption: '2026 年 8 月 9 日　無限撃ち・実績・スマホ対応を加えた版',
+        type: 'x', src: 'https://x.com/roilabo_jp/status/2086271168156467599', title: 'アップデートの紹介', caption: '2026 年 8 月 9 日　無限撃ち・実績・スマホ対応を加えた版',
         stats: [{ label: '表示', value: '41,966' }, { label: 'いいね', value: '309' }, { label: 'リポスト', value: '33' }, { label: 'ブックマーク', value: '145' }],
       },
     ],
