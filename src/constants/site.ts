@@ -5,7 +5,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://my-portfol
 
 export const SITE_EMAIL = 'rinkyouaoi@gmail.com';
 
-export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@roil_hci';
+export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@roilabo';
 export const NOTE_URL = 'https://note.com/roils';
 export const X_URL = 'https://x.com/Roil_HCI';
 export const GITHUB_URL = 'https://github.com/Roiril';

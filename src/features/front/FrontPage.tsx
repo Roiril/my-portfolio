@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- 寸法と圧縮を済ませた絵を、そのまま切り抜いて重ねるため */
 import Link from 'next/link';
 import { GuideCards } from '@/features/books';
+import { GITHUB_URL, NOTE_URL, X_URL, YOUTUBE_CHANNEL_URL } from '@/constants/site';
 import FrontMotion from './FrontMotion';
 import { frontFonts } from './fonts';
 import './front.css';
@@ -265,7 +266,7 @@ export default function FrontPage() {
         <h2>大晴</h2>
         <p className="tag">採用・インターンのご連絡や、研究・制作についての<br />ご相談はメールでお送りください。</p>
         <a className="mail" href="mailto:rinkyouaoi@gmail.com">rinkyouaoi@gmail.com</a>
-        <p className="links sns"><Link className="link" href="/resume">経歴</Link><a className="link" href="https://github.com/Roiril">GitHub</a><a className="link" href="https://x.com/Roil_HCI">X</a><a className="link" href="https://note.com/roils">note</a><a className="link" href="https://www.youtube.com/@roil_hci">YouTube</a></p>
+        <p className="links sns"><Link className="link" href="/resume">経歴</Link><a className="link" href={GITHUB_URL}>GitHub</a><a className="link" href={X_URL}>X</a><a className="link" href={NOTE_URL}>note</a><a className="link" href={YOUTUBE_CHANNEL_URL}>YouTube</a></p>
         <p className="ai">Claude Code と Codex を活用して実装し、要件の整理、設計の把握、テストと動作検証を行っています。</p>
       </div>
     </section>
